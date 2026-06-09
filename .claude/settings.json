@@ -1,0 +1,16 @@
+{
+  "$comment": "Wire the SessionStart hook so bootstrap.md + progress.md are injected each session. Set your model. Adjust the hook path to where you place this repo. See https://docs.claude.com/en/docs/claude-code for current hook events.",
+  "model": "{{MODEL_ID}}",
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "$CLAUDE_PROJECT_DIR/.claude/hooks/session_start.sh"
+          }
+        ]
+      }
+    ]
+  }
+}
