@@ -11,7 +11,9 @@ cat <<EOF
 Next steps:
   1. Edit CLAUDE.md — replace every {{PLACEHOLDER}} (assistant name, who you are,
      principles, privacy boundaries, recurring tasks).
-  2. Set "model" in .claude/settings.json.
+  2. Don't add a "model" to .claude/settings.json — a project-level model overrides
+     your global setting and pins the project to one model. Inherit the global
+     config; switch per-session with /model.
   3. Point your agent runtime at this directory as its working dir / project so it
      loads CLAUDE.md and runs the SessionStart hook.
      (Claude Code reads .claude/settings.json automatically from the project dir.)

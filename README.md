@@ -44,7 +44,7 @@ CLAUDE.md                 # instructions template (placeholders)
 ARCHITECTURE.md           # design rationale
 setup.sh                  # one-shot adoption script
 .claude/
-  settings.json           # model + SessionStart hook wiring
+  settings.json           # SessionStart hook wiring (no model pin — inherits global)
   hooks/session_start.sh  # injects bootstrap + progress (fail-open)
 state/
   bootstrap.md            # current goals/todos/env (hook-injected each session)

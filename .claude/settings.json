@@ -1,6 +1,5 @@
 {
-  "$comment": "Wire the SessionStart hook so bootstrap.md + progress.md are injected each session. Set your model. Adjust the hook path to where you place this repo. See https://docs.claude.com/en/docs/claude-code for current hook events.",
-  "model": "{{MODEL_ID}}",
+  "$comment": "Wire the SessionStart hook so bootstrap.md + progress.md are injected each session. Deliberately no 'model' key: a project-level model overrides your global setting and pins this project to one model forever. Let it inherit from your global config (~/.claude/settings.json) and switch with /model when needed. Adjust the hook path to where you place this repo. See https://docs.claude.com/en/docs/claude-code for current hook events.",
   "hooks": {
     "SessionStart": [
       {
